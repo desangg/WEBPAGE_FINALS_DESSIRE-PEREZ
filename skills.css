@@ -1,0 +1,149 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main{
+    background-image: linear-gradient(rgb(104, 11, 104), rgb(12, 12, 12), pink);
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    position: relative;
+    padding-bottom: 40px;
+}
+.navbar{
+    width: 86%;
+    display: flex;
+    margin: auto;
+    padding: 15px 0;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.navbar .logo{
+    width: 200px;
+    max-width: 100%;
+}
+.nav-links{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-links a{
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease-in-out;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-links a:hover{
+    transform: scale(1.05);
+    color: black;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 150px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.button-container button{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(228, 205, 205);
+    font-size: 20px;
+    box-shadow: 0 4px 10px rgba(252, 247, 247, 0.541);
+    border: none;
+}
+.btn{
+    display: inline-block;
+    padding: 50px 150px;
+    border-radius: 15px;
+    background-color: rgba(211, 122, 211, 0.76);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(203, 195, 214);
+    transition: transform 0.5s ease-in-out;
+  
+}
+.btn:hover{
+    transform: scale(1.05);
+    background-color: transparent;
+    border: 1px solid rgb(235, 229, 229);
+}
+@media (max-width: 992px){
+
+    .navbar{
+        width: 92%;
+    }
+
+    .navbar .logo{
+        width: 170px;
+    }
+
+    .nav-links a{
+        font-size: 17px;
+    }
+
+    .button-container{
+        gap: 50px;
+        margin-top: 120px;
+    }
+
+    .btn{
+        padding: 40px 100px;
+    }
+
+    .btn a{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links{
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a{
+        font-size: 15px;
+    }
+
+    .button-container{
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 80px;
+    }
+
+    .btn{
+        width: 90%;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .btn a{
+        font-size: 18px;
+    }
+}
